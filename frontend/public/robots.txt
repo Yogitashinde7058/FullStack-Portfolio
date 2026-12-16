@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://full-stack-portfolio-sage.vercel.app/sitemap.xml
